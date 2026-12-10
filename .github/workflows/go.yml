@@ -26,9 +26,9 @@ jobs:
       - name: Build binary
         run: |
           mkdir -p dist
-          go build -v -o dist/app .
+          go build -v -o dist/linux-app .
 
       - name: Create Release and upload binary
         uses: softprops/action-gh-release@v2
         with:
-          files: dist/app
+          files: dist/linux-app
