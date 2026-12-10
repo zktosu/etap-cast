@@ -1,15 +1,3 @@
-# Untitled prompt
-
----
-
-## You
-
-pardus etap üzerinde bir uygulama ihtiyacım var. bu uygulama miracast (direct wifi) özelliğini kullanarak tahtaya android lerin internet paylaşımı olmadan ekran yansıtmasını sağlamalı. bunun için bir golang ile uygulama yazar mısın? cli olacak, ayrıca gerekli paketlerin sisteme yüklenmesi, sistemin gereksinimleri kaşılayıp karşılamadıklarını da kontrol edecek flag lar olmalı. ben bu uygulama ile sistemin uygunluk kontrolünü yapacağım, bir başka flag ile gerekli eksik paketleri yükleyeceğm, bir başka flag ile ekran yansıtmanın aktif olmasını android in tahtayı yansıtılabilir ekran olarak görmesini sağlayabilmeliyim.
-
----
-
-## AI Studio
-
 Pardus ETAP (Debian tabanlı) akıllı tahtalarda, internet paylaşımı (hotspot) açmadan doğrudan **Wi-Fi Direct (Wi-Fi P2P) / Miracast (WFD Sink)** üzerinden Android ekran yansıtma alabilmek için Go (Golang) ile yazılmış, harici Go paketi bağımlılığı olmayan tek dosyalık bir CLI uygulaması hazırladım.
 
 ### Uygulamanın Mimari Mantığı
