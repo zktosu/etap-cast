@@ -1,4 +1,4 @@
-Pardus ETAP (Debian tabanlı) akıllı tahtalarda, internet paylaşımı (hotspot) açmadan doğrudan **Wi-Fi Direct (Wi-Fi P2P) / Miracast (WFD Sink)** üzerinden Android ekran yansıtma alabilmek için Go (Golang) ile yazılmış, harici Go paketi bağımlılığı olmayan tek dosyalık bir CLI uygulaması hazırladım.
+Pardus ETAP (Debian tabanlı) akıllı tahtalarda, internet paylaşımı (hotspot) açmadan doğrudan **Wi-Fi Direct (Wi-Fi P2P) / Miracast (WFD Sink)** üzerinden Android ekran yansıtma alabilmek için Go (Golang) ile yazılmış, harici Go paketi bağımlılığı olmayan tek dosyalık bir CLI uygulaması
 
 ### Uygulamanın Mimari Mantığı
 Linux/Pardus tarafında bir cihazın Android tarafından **"Kablosuz Ekran / Cast / Smart View"** alıcısı olarak görünebilmesi için şu adımlar gerekir:
